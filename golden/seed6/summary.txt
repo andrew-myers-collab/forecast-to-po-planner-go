@@ -1,0 +1,38 @@
+As-of 2026-03-30  history 2026-01-05 to 2026-03-29 (12 weeks)  z=1.65
+Supplier SUP-A  cap 207834.36  uncapped 69278.12  allocated 69278.12
+  DEMO-2001  qty 570  value 9672.90  ORDER  OUTLIER_CLIPPED
+  DEMO-2007  qty 640  value 5459.20  ORDER  LOW_CONF
+  DEMO-2019  qty 500  value 2620.00  ORDER  OUTLIER_CLIPPED,MOQ_DRIVEN
+  DEMO-2022  qty 624  value 11768.64  ORDER  PACK_ROUNDED
+  DEMO-2025  qty 864  value 7629.12  ORDER  PACK_ROUNDED
+  DEMO-2029  qty 692  value 7307.52  ORDER  STOCKOUT_RISK
+  DEMO-2034  qty 475  value 2579.25  ORDER  -
+  DEMO-2037  qty 474  value 6010.32  ORDER  -
+  DEMO-2040  qty 821  value 16231.17  ORDER  -
+Supplier SUP-B  cap 23025  uncapped 46050.79  allocated 23021.65
+  DEMO-2023  qty 120  value 673.20  ORDER  PACK_ROUNDED
+  DEMO-2026  qty 660  value 5326.20  ORDER  PACK_ROUNDED
+  DEMO-2028  qty 1579  value 16895.3  ORDER  STOCKOUT_RISK
+  DEMO-2035  qty 1  value 4.91  CAPPED  -
+  DEMO-2038  qty 12  value 122.04  CAPPED  OUTLIER_CLIPPED
+Supplier SUP-C  cap none  uncapped 46362.65  allocated 46362.65
+  DEMO-2003  qty 874  value 9736.36  ORDER  OUTLIER_CLIPPED,NO_CAP
+  DEMO-2009  qty 645  value 4843.95  ORDER  LOW_CONF,NO_CAP
+  DEMO-2021  qty 500  value 4960.00  ORDER  MOQ_DRIVEN,NO_CAP
+  DEMO-2024  qty 504  value 4934.16  ORDER  PACK_ROUNDED,NO_CAP
+  DEMO-2027  qty 888  value 7752.24  ORDER  PACK_ROUNDED,NO_CAP
+  DEMO-2033  qty 146  value 1205.96  ORDER  NO_CAP
+  DEMO-2036  qty 534  value 10231.44  ORDER  NO_CAP
+  DEMO-2039  qty 214  value 2698.54  ORDER  NO_CAP
+Status counts:
+  CAPPED: 2
+  DEFERRED_CAP: 5
+  ERROR: 2
+  NO_DEMAND: 2
+  NO_ORDER_NEEDED: 6
+  ORDER: 20
+  SKIPPED_NO_HISTORY: 3
+Deferred items: DEMO-2002, DEMO-2008, DEMO-2018, DEMO-2020, DEMO-2032
+ERROR DEMO-2030: Bad data: pack_multiple <= 0.
+ERROR DEMO-2031: Bad data: on_hand < 0.
+First stockout risk DEMO-2004: No history: 2 week(s) of data, need 4. No suggestion. No stock and nothing on order: stockout risk.

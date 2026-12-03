@@ -1,0 +1,39 @@
+As-of 2026-04-02  history 2026-02-02 to 2026-03-29 (8 weeks)  z=2.0
+Supplier SUP-A  cap 151304.31  uncapped 49826.26  allocated 49826.26
+  DEMO-2001  qty 655  value 12910.05  ORDER  -
+  DEMO-2007  qty 459  value 1445.85  ORDER  LOW_CONF
+  DEMO-2019  qty 500  value 7310.00  ORDER  MOQ_DRIVEN
+  DEMO-2022  qty 204  value 1709.52  ORDER  PACK_ROUNDED,STOCKOUT_RISK
+  DEMO-2025  qty 84  value 225.96  ORDER  PACK_ROUNDED,STOCKOUT_RISK
+  DEMO-2029  qty 1011  value 2901.57  ORDER  STOCKOUT_RISK
+  DEMO-2034  qty 557  value 9040.11  ORDER  -
+  DEMO-2037  qty 580  value 3120.40  ORDER  -
+  DEMO-2040  qty 590  value 11162.80  ORDER  -
+Supplier SUP-B  cap 27465  uncapped 55636.03  allocated 27463.62
+  DEMO-2008  qty 3  value 10.86  CAPPED  LOW_CONF
+  DEMO-2023  qty 552  value 2279.76  ORDER  PACK_ROUNDED,STOCKOUT_RISK
+  DEMO-2026  qty 372  value 3969.24  ORDER  OUTLIER_CLIPPED,PACK_ROUNDED
+  DEMO-2028  qty 1214  value 12467.78  ORDER  STOCKOUT_RISK
+  DEMO-2032  qty 569  value 8734.15  CAPPED  -
+  DEMO-2038  qty 1  value 1.83  CAPPED  -
+Supplier SUP-C  cap none  uncapped 49272.92  allocated 49272.92
+  DEMO-2003  qty 381  value 2209.8  ORDER  OUTLIER_CLIPPED,NO_CAP
+  DEMO-2009  qty 95  value 199.5  ORDER  LOW_CONF,NO_CAP
+  DEMO-2021  qty 500  value 6385.00  ORDER  MOQ_DRIVEN,NO_CAP
+  DEMO-2024  qty 696  value 11894.64  ORDER  PACK_ROUNDED,STOCKOUT_RISK,NO_CAP
+  DEMO-2027  qty 696  value 12660.24  ORDER  PACK_ROUNDED,STOCKOUT_RISK,NO_CAP
+  DEMO-2033  qty 474  value 1341.42  ORDER  OUTLIER_CLIPPED,NO_CAP
+  DEMO-2036  qty 466  value 8723.52  ORDER  NO_CAP
+  DEMO-2039  qty 604  value 5858.8  ORDER  NO_CAP
+Status counts:
+  CAPPED: 3
+  DEFERRED_CAP: 4
+  ERROR: 2
+  NO_DEMAND: 2
+  NO_ORDER_NEEDED: 6
+  ORDER: 20
+  SKIPPED_NO_HISTORY: 3
+Deferred items: DEMO-2002, DEMO-2018, DEMO-2020, DEMO-2035
+ERROR DEMO-2030: Bad data: pack_multiple <= 0.
+ERROR DEMO-2031: Bad data: on_hand < 0.
+First stockout risk DEMO-2004: No history: 2 week(s) of data, need 4. No suggestion. No stock and nothing on order: stockout risk.

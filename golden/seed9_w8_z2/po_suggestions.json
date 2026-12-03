@@ -1,0 +1,2351 @@
+{
+  "as_of": "2026-04-02",
+  "weeks": 8,
+  "z": 2.0,
+  "suppliers": {
+    "SUP-A": {
+      "cap": "151304.31",
+      "uncapped_value": "49826.26",
+      "allocated_value": "49826.26"
+    },
+    "SUP-B": {
+      "cap": "27465",
+      "uncapped_value": "55636.03",
+      "allocated_value": "27463.62"
+    },
+    "SUP-C": {
+      "cap": null,
+      "uncapped_value": "49272.92",
+      "allocated_value": "49272.92"
+    }
+  },
+  "rows": [
+    {
+      "item": "DEMO-2001",
+      "supplier": "SUP-A",
+      "status": "ORDER",
+      "qty": 655,
+      "wanted_qty": 655,
+      "unit_cost": "19.71",
+      "value": "12910.05",
+      "flags": [],
+      "rules": [],
+      "rationale": "Forecast 148.0/week (21.15/day), lead 21 d, SS 84, IP 508, ROP 529, OUT 1163, need 655, MOQ 1, pack 1, order 655.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          164,
+          172,
+          108,
+          151,
+          158,
+          165,
+          167,
+          118
+        ],
+        "IP": 508,
+        "lead_time_days": 21,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          164.0,
+          172.0,
+          108.0,
+          151.0,
+          158.0,
+          165.0,
+          167.0,
+          118.0
+        ],
+        "median": 161.0,
+        "mad": 8.0,
+        "clip_limit": 196.5824,
+        "W": 148.02777777777777,
+        "sigma": 24.041259177862187,
+        "d": 21.146825396825395,
+        "SS": 84,
+        "ROP": 529,
+        "OUT": 1163,
+        "raw": 655,
+        "q1": 655,
+        "q": 655,
+        "cover_days": 3.022518296115595,
+        "cap_step": {
+          "cap_remaining_before": "114388.10",
+          "value": "12910.05",
+          "result": "fits"
+        }
+      },
+      "cover": 3.022518296115595
+    },
+    {
+      "item": "DEMO-2004",
+      "supplier": "SUP-A",
+      "status": "SKIPPED_NO_HISTORY",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "4.34",
+      "value": "0",
+      "flags": [
+        "STOCKOUT_RISK"
+      ],
+      "rules": [
+        "FPL001",
+        "FPL009"
+      ],
+      "rationale": "No history: 2 week(s) of data, need 4. No suggestion. No stock and nothing on order: stockout risk.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          123,
+          150
+        ],
+        "IP": 0,
+        "lead_time_days": 21,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1
+      },
+      "cover": null
+    },
+    {
+      "item": "DEMO-2007",
+      "supplier": "SUP-A",
+      "status": "ORDER",
+      "qty": 459,
+      "wanted_qty": 459,
+      "unit_cost": "3.15",
+      "value": "1445.85",
+      "flags": [
+        "LOW_CONF"
+      ],
+      "rules": [
+        "FPL002"
+      ],
+      "rationale": "Forecast 139.8/week (19.97/day), lead 21 d, SS 67, IP 447, ROP 487, OUT 906, need 459, MOQ 1, pack 1, order 459.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          137,
+          167,
+          124,
+          121,
+          150
+        ],
+        "IP": 447,
+        "lead_time_days": 21,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 5,
+        "clipped": [
+          137.0,
+          167.0,
+          124.0,
+          121.0,
+          150.0
+        ],
+        "median": null,
+        "mad": null,
+        "clip_limit": null,
+        "W": 139.8,
+        "sigma": 19.070920271449932,
+        "d": 19.97142857142857,
+        "SS": 67,
+        "ROP": 487,
+        "OUT": 906,
+        "raw": 459,
+        "q1": 459,
+        "q": 459,
+        "cover_days": 1.3819742489270397,
+        "cap_step": {
+          "cap_remaining_before": "126996.75",
+          "value": "1445.85",
+          "result": "fits"
+        }
+      },
+      "cover": 1.3819742489270397
+    },
+    {
+      "item": "DEMO-2010",
+      "supplier": "SUP-A",
+      "status": "NO_ORDER_NEEDED",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "9.38",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL004"
+      ],
+      "rationale": "Stock 1059 is above the reorder point 398. No order.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          86,
+          94,
+          121,
+          123,
+          80,
+          125,
+          124,
+          106
+        ],
+        "IP": 1059,
+        "lead_time_days": 21,
+        "target_days": 45,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          86.0,
+          94.0,
+          121.0,
+          123.0,
+          80.0,
+          125.0,
+          124.0,
+          106.0
+        ],
+        "median": 113.5,
+        "mad": 11.0,
+        "clip_limit": 162.4258,
+        "W": 110.97222222222223,
+        "sigma": 18.53134410359147,
+        "d": 15.853174603174605,
+        "SS": 65,
+        "ROP": 398,
+        "OUT": 1112
+      },
+      "cover": null
+    },
+    {
+      "item": "DEMO-2013",
+      "supplier": "SUP-A",
+      "status": "NO_ORDER_NEEDED",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "19.69",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL004"
+      ],
+      "rationale": "Stock 650 is above the reorder point 157. No order.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          77,
+          80,
+          65,
+          75,
+          57,
+          54,
+          56,
+          70
+        ],
+        "IP": 650,
+        "lead_time_days": 14,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          77.0,
+          80.0,
+          65.0,
+          75.0,
+          57.0,
+          54.0,
+          56.0,
+          70.0
+        ],
+        "median": 67.5,
+        "mad": 10.0,
+        "clip_limit": 111.97800000000001,
+        "W": 63.69444444444444,
+        "sigma": 10.250435530816658,
+        "d": 9.09920634920635,
+        "SS": 29,
+        "ROP": 157,
+        "OUT": 430
+      },
+      "cover": null
+    },
+    {
+      "item": "DEMO-2016",
+      "supplier": "SUP-A",
+      "status": "NO_DEMAND",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "6.46",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL011"
+      ],
+      "rationale": "Forecast is 0. No order.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "IP": 40,
+        "lead_time_days": 7,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mad": 0.0,
+        "clip_limit": null,
+        "W": 0.0,
+        "sigma": 0.0
+      },
+      "cover": null
+    },
+    {
+      "item": "DEMO-2019",
+      "supplier": "SUP-A",
+      "status": "ORDER",
+      "qty": 500,
+      "wanted_qty": 500,
+      "unit_cost": "14.62",
+      "value": "7310.00",
+      "flags": [
+        "MOQ_DRIVEN"
+      ],
+      "rules": [
+        "FPL005"
+      ],
+      "rationale": "Forecast 21.1/week (3.02/day), lead 14 d, SS 7, IP 46, ROP 50, OUT 140, need 94, MOQ 500, pack 1, order 500.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          17,
+          21,
+          22,
+          21,
+          17,
+          23,
+          23,
+          21
+        ],
+        "IP": 46,
+        "lead_time_days": 14,
+        "target_days": 30,
+        "moq": 500,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          17.0,
+          21.0,
+          22.0,
+          21.0,
+          17.0,
+          23.0,
+          23.0,
+          21.0
+        ],
+        "median": 21.0,
+        "mad": 1.5,
+        "clip_limit": 27.6717,
+        "W": 21.13888888888889,
+        "sigma": 2.38671920665766,
+        "d": 3.0198412698412698,
+        "SS": 7,
+        "ROP": 50,
+        "OUT": 140,
+        "raw": 94,
+        "q1": 500,
+        "q": 500,
+        "cover_days": 1.2325886990801576,
+        "cap_step": {
+          "cap_remaining_before": "137427.15",
+          "value": "7310.00",
+          "result": "fits"
+        }
+      },
+      "cover": 1.2325886990801576
+    },
+    {
+      "item": "DEMO-2022",
+      "supplier": "SUP-A",
+      "status": "ORDER",
+      "qty": 204,
+      "wanted_qty": 204,
+      "unit_cost": "8.38",
+      "value": "1709.52",
+      "flags": [
+        "PACK_ROUNDED",
+        "STOCKOUT_RISK"
+      ],
+      "rules": [
+        "FPL006",
+        "FPL009"
+      ],
+      "rationale": "Forecast 62.8/week (8.96/day), lead 7 d, SS 14, IP 62, ROP 77, OUT 265, need 203, MOQ 1, pack 12, order 204.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          63,
+          49,
+          60,
+          63,
+          69,
+          57,
+          61,
+          69
+        ],
+        "IP": 62,
+        "lead_time_days": 7,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 12,
+        "n": 8,
+        "clipped": [
+          63.0,
+          49.0,
+          60.0,
+          63.0,
+          69.0,
+          57.0,
+          61.0,
+          69.0
+        ],
+        "median": 62.0,
+        "mad": 3.5,
+        "clip_limit": 77.5673,
+        "W": 62.75,
+        "sigma": 6.5013734812620285,
+        "d": 8.964285714285714,
+        "SS": 14,
+        "ROP": 77,
+        "OUT": 265,
+        "raw": 203,
+        "q1": 203,
+        "q": 204,
+        "cover_days": -0.08366533864541754,
+        "cap_step": {
+          "cap_remaining_before": "148176.78",
+          "value": "1709.52",
+          "result": "fits"
+        }
+      },
+      "cover": -0.08366533864541754
+    },
+    {
+      "item": "DEMO-2025",
+      "supplier": "SUP-A",
+      "status": "ORDER",
+      "qty": 84,
+      "wanted_qty": 84,
+      "unit_cost": "2.69",
+      "value": "225.96",
+      "flags": [
+        "PACK_ROUNDED",
+        "STOCKOUT_RISK"
+      ],
+      "rules": [
+        "FPL006",
+        "FPL009"
+      ],
+      "rationale": "Forecast 23.0/week (3.29/day), lead 14 d, SS 8, IP 45, ROP 54, OUT 123, need 78, MOQ 1, pack 12, order 84.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          23,
+          23,
+          23,
+          22,
+          17,
+          25,
+          25,
+          24
+        ],
+        "IP": 45,
+        "lead_time_days": 14,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 12,
+        "n": 8,
+        "clipped": [
+          23.0,
+          23.0,
+          23.0,
+          22.0,
+          17.0,
+          25.0,
+          25.0,
+          24.0
+        ],
+        "median": 23.0,
+        "mad": 1.0,
+        "clip_limit": 27.4478,
+        "W": 23.0,
+        "sigma": 2.5495097567963922,
+        "d": 3.2857142857142856,
+        "SS": 8,
+        "ROP": 54,
+        "OUT": 123,
+        "raw": 78,
+        "q1": 78,
+        "q": 84,
+        "cover_days": -0.30434782608695654,
+        "cap_step": {
+          "cap_remaining_before": "148402.74",
+          "value": "225.96",
+          "result": "fits"
+        }
+      },
+      "cover": -0.30434782608695654
+    },
+    {
+      "item": "DEMO-2029",
+      "supplier": "SUP-A",
+      "status": "ORDER",
+      "qty": 1011,
+      "wanted_qty": 1011,
+      "unit_cost": "2.87",
+      "value": "2901.57",
+      "flags": [
+        "STOCKOUT_RISK"
+      ],
+      "rules": [
+        "FPL009"
+      ],
+      "rationale": "Forecast 128.9/week (18.41/day), lead 21 d, SS 72, IP 0, ROP 459, OUT 1011, need 1011, MOQ 1, pack 1, order 1011.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          147,
+          149,
+          113,
+          114,
+          151,
+          142,
+          144,
+          98
+        ],
+        "IP": 0,
+        "lead_time_days": 21,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          147.0,
+          149.0,
+          113.0,
+          114.0,
+          151.0,
+          142.0,
+          144.0,
+          98.0
+        ],
+        "median": 143.0,
+        "mad": 7.0,
+        "clip_limit": 174.1346,
+        "W": 128.86111111111111,
+        "sigma": 20.561753677294025,
+        "d": 18.408730158730158,
+        "SS": 72,
+        "ROP": 459,
+        "OUT": 1011,
+        "raw": 1011,
+        "q1": 1011,
+        "q": 1011,
+        "cover_days": -21.0,
+        "cap_step": {
+          "cap_remaining_before": "151304.31",
+          "value": "2901.57",
+          "result": "fits"
+        }
+      },
+      "cover": -21.0
+    },
+    {
+      "item": "DEMO-2034",
+      "supplier": "SUP-A",
+      "status": "ORDER",
+      "qty": 557,
+      "wanted_qty": 557,
+      "unit_cost": "16.23",
+      "value": "9040.11",
+      "flags": [],
+      "rules": [],
+      "rationale": "Forecast 176.2/week (25.18/day), lead 7 d, SS 50, IP 198, ROP 227, OUT 755, need 557, MOQ 1, pack 1, order 557.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          205,
+          220,
+          169,
+          205,
+          153,
+          156,
+          184,
+          173
+        ],
+        "IP": 198,
+        "lead_time_days": 7,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          205.0,
+          220.0,
+          169.0,
+          205.0,
+          153.0,
+          156.0,
+          184.0,
+          173.0
+        ],
+        "median": 178.5,
+        "mad": 24.0,
+        "clip_limit": 285.2472,
+        "W": 176.25,
+        "sigma": 24.67756355188135,
+        "d": 25.178571428571427,
+        "SS": 50,
+        "ROP": 227,
+        "OUT": 755,
+        "raw": 557,
+        "q1": 557,
+        "q": 557,
+        "cover_days": 0.8638297872340426,
+        "cap_step": {
+          "cap_remaining_before": "146467.26",
+          "value": "9040.11",
+          "result": "fits"
+        }
+      },
+      "cover": 0.8638297872340426
+    },
+    {
+      "item": "DEMO-2037",
+      "supplier": "SUP-A",
+      "status": "ORDER",
+      "qty": 580,
+      "wanted_qty": 580,
+      "unit_cost": "5.38",
+      "value": "3120.40",
+      "flags": [],
+      "rules": [],
+      "rationale": "Forecast 128.1/week (18.30/day), lead 7 d, SS 53, IP 151, ROP 182, OUT 731, need 580, MOQ 1, pack 1, order 580.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          139,
+          153,
+          97,
+          101,
+          160,
+          103,
+          155,
+          121
+        ],
+        "IP": 151,
+        "lead_time_days": 7,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          139.0,
+          153.0,
+          97.0,
+          101.0,
+          160.0,
+          103.0,
+          155.0,
+          121.0
+        ],
+        "median": 130.0,
+        "mad": 26.0,
+        "clip_limit": 245.6428,
+        "W": 128.08333333333334,
+        "sigma": 26.348963113239524,
+        "d": 18.297619047619047,
+        "SS": 53,
+        "ROP": 182,
+        "OUT": 731,
+        "raw": 580,
+        "q1": 580,
+        "q": 580,
+        "cover_days": 1.2524398178269351,
+        "cap_step": {
+          "cap_remaining_before": "130117.15",
+          "value": "3120.40",
+          "result": "fits"
+        }
+      },
+      "cover": 1.2524398178269351
+    },
+    {
+      "item": "DEMO-2040",
+      "supplier": "SUP-A",
+      "status": "ORDER",
+      "qty": 590,
+      "wanted_qty": 590,
+      "unit_cost": "18.92",
+      "value": "11162.80",
+      "flags": [],
+      "rules": [],
+      "rationale": "Forecast 177.4/week (25.35/day), lead 21 d, SS 104, IP 579, ROP 637, OUT 1169, need 590, MOQ 1, pack 1, order 590.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          165,
+          218,
+          149,
+          168,
+          154,
+          200,
+          142,
+          213
+        ],
+        "IP": 579,
+        "lead_time_days": 21,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          165.0,
+          218.0,
+          149.0,
+          168.0,
+          154.0,
+          200.0,
+          142.0,
+          213.0
+        ],
+        "median": 166.5,
+        "mad": 21.0,
+        "clip_limit": 259.9038,
+        "W": 177.44444444444446,
+        "sigma": 29.91147653612955,
+        "d": 25.34920634920635,
+        "SS": 104,
+        "ROP": 637,
+        "OUT": 1169,
+        "raw": 590,
+        "q1": 590,
+        "q": 590,
+        "cover_days": 1.840951784596116,
+        "cap_step": {
+          "cap_remaining_before": "125550.90",
+          "value": "11162.80",
+          "result": "fits"
+        }
+      },
+      "cover": 1.840951784596116
+    },
+    {
+      "item": "DEMO-2002",
+      "supplier": "SUP-B",
+      "status": "DEFERRED_CAP",
+      "qty": 0,
+      "wanted_qty": 135,
+      "unit_cost": "9.65",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL008"
+      ],
+      "rationale": "Forecast 43.6/week (6.23/day), lead 14 d, SS 17, IP 101, ROP 105, OUT 236, need 135, MOQ 1, pack 1, order 135. Deferred: cap left 1.38 cannot buy the MOQ and pack.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          49,
+          38,
+          50,
+          34,
+          51,
+          42,
+          44,
+          43
+        ],
+        "IP": 101,
+        "lead_time_days": 14,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          49.0,
+          38.0,
+          50.0,
+          34.0,
+          51.0,
+          42.0,
+          44.0,
+          43.0
+        ],
+        "median": 43.5,
+        "mad": 5.5,
+        "clip_limit": 67.9629,
+        "W": 43.611111111111114,
+        "sigma": 5.986592162013855,
+        "d": 6.23015873015873,
+        "SS": 17,
+        "ROP": 105,
+        "OUT": 236,
+        "raw": 135,
+        "q1": 135,
+        "q": 135,
+        "cover_days": 2.2114649681528653,
+        "cap_step": {
+          "cap_remaining_before": "1.38",
+          "value": "1302.75",
+          "result": "deferred"
+        }
+      },
+      "cover": 2.2114649681528653
+    },
+    {
+      "item": "DEMO-2005",
+      "supplier": "SUP-B",
+      "status": "SKIPPED_NO_HISTORY",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "19.66",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL001"
+      ],
+      "rationale": "No history: 2 week(s) of data, need 4. No suggestion.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          156,
+          196
+        ],
+        "IP": 50,
+        "lead_time_days": 14,
+        "target_days": 45,
+        "moq": 1,
+        "pack_multiple": 1
+      },
+      "cover": null
+    },
+    {
+      "item": "DEMO-2008",
+      "supplier": "SUP-B",
+      "status": "CAPPED",
+      "qty": 3,
+      "wanted_qty": 290,
+      "unit_cost": "3.62",
+      "value": "10.86",
+      "flags": [
+        "LOW_CONF"
+      ],
+      "rules": [
+        "FPL002",
+        "FPL007"
+      ],
+      "rationale": "Forecast 63.8/week (9.11/day), lead 7 d, SS 28, IP 76, ROP 92, OUT 366, need 290, MOQ 1, pack 1, order 290. Capped to 3 (shortfall 287).",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          84,
+          55,
+          53,
+          54,
+          73
+        ],
+        "IP": 76,
+        "lead_time_days": 7,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 5,
+        "clipped": [
+          84.0,
+          55.0,
+          53.0,
+          54.0,
+          73.0
+        ],
+        "median": null,
+        "mad": null,
+        "clip_limit": null,
+        "W": 63.8,
+        "sigma": 13.989281611290838,
+        "d": 9.114285714285714,
+        "SS": 28,
+        "ROP": 92,
+        "OUT": 366,
+        "raw": 290,
+        "q1": 290,
+        "q": 290,
+        "cover_days": 1.338557993730408,
+        "cap_step": {
+          "cap_remaining_before": "14.07",
+          "value": "1049.80",
+          "result": "capped to 3, shortfall 287"
+        }
+      },
+      "cover": 1.338557993730408
+    },
+    {
+      "item": "DEMO-2011",
+      "supplier": "SUP-B",
+      "status": "NO_ORDER_NEEDED",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "15.63",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL004"
+      ],
+      "rationale": "Stock 757 is above the reorder point 92. No order.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          68,
+          81,
+          74,
+          85,
+          70,
+          87,
+          70,
+          77
+        ],
+        "IP": 757,
+        "lead_time_days": 7,
+        "target_days": 45,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          68.0,
+          81.0,
+          74.0,
+          85.0,
+          70.0,
+          87.0,
+          70.0,
+          77.0
+        ],
+        "median": 75.5,
+        "mad": 5.5,
+        "clip_limit": 99.9629,
+        "W": 76.94444444444444,
+        "sigma": 7.230886134196436,
+        "d": 10.992063492063492,
+        "SS": 15,
+        "ROP": 92,
+        "OUT": 587
+      },
+      "cover": null
+    },
+    {
+      "item": "DEMO-2014",
+      "supplier": "SUP-B",
+      "status": "NO_ORDER_NEEDED",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "15.16",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL004"
+      ],
+      "rationale": "Stock 781 is above the reorder point 106. No order.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          79,
+          95,
+          81,
+          102,
+          64,
+          69,
+          68,
+          86
+        ],
+        "IP": 781,
+        "lead_time_days": 7,
+        "target_days": 45,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          79.0,
+          95.0,
+          81.0,
+          102.0,
+          64.0,
+          69.0,
+          68.0,
+          86.0
+        ],
+        "median": 80.0,
+        "mad": 11.5,
+        "clip_limit": 131.1497,
+        "W": 78.27777777777777,
+        "sigma": 13.44831375515692,
+        "d": 11.182539682539682,
+        "SS": 27,
+        "ROP": 106,
+        "OUT": 609
+      },
+      "cover": null
+    },
+    {
+      "item": "DEMO-2017",
+      "supplier": "SUP-B",
+      "status": "NO_DEMAND",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "5.24",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL011"
+      ],
+      "rationale": "Forecast is 0. No order.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "IP": 40,
+        "lead_time_days": 21,
+        "target_days": 45,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mad": 0.0,
+        "clip_limit": null,
+        "W": 0.0,
+        "sigma": 0.0
+      },
+      "cover": null
+    },
+    {
+      "item": "DEMO-2018",
+      "supplier": "SUP-B",
+      "status": "DEFERRED_CAP",
+      "qty": 0,
+      "wanted_qty": 500,
+      "unit_cost": "6.47",
+      "value": "0",
+      "flags": [
+        "MOQ_DRIVEN"
+      ],
+      "rules": [
+        "FPL005",
+        "FPL008"
+      ],
+      "rationale": "Forecast 18.6/week (2.65/day), lead 14 d, SS 7, IP 40, ROP 45, OUT 124, need 84, MOQ 500, pack 1, order 500. Deferred: cap left 14.07 cannot buy the MOQ and pack.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          19,
+          17,
+          16,
+          22,
+          15,
+          21,
+          18,
+          19
+        ],
+        "IP": 40,
+        "lead_time_days": 14,
+        "target_days": 30,
+        "moq": 500,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          19.0,
+          17.0,
+          16.0,
+          22.0,
+          15.0,
+          21.0,
+          18.0,
+          19.0
+        ],
+        "median": 18.5,
+        "mad": 2.0,
+        "clip_limit": 27.3956,
+        "W": 18.555555555555557,
+        "sigma": 2.38671920665766,
+        "d": 2.650793650793651,
+        "SS": 7,
+        "ROP": 45,
+        "OUT": 124,
+        "raw": 84,
+        "q1": 500,
+        "q": 500,
+        "cover_days": 1.0898203592814357,
+        "cap_step": {
+          "cap_remaining_before": "14.07",
+          "value": "3235.00",
+          "result": "deferred"
+        }
+      },
+      "cover": 1.0898203592814357
+    },
+    {
+      "item": "DEMO-2020",
+      "supplier": "SUP-B",
+      "status": "DEFERRED_CAP",
+      "qty": 0,
+      "wanted_qty": 500,
+      "unit_cost": "14.83",
+      "value": "0",
+      "flags": [
+        "MOQ_DRIVEN"
+      ],
+      "rules": [
+        "FPL005",
+        "FPL008"
+      ],
+      "rationale": "Forecast 19.4/week (2.77/day), lead 14 d, SS 7, IP 42, ROP 46, OUT 130, need 88, MOQ 500, pack 1, order 500. Deferred: cap left 14.07 cannot buy the MOQ and pack.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          22,
+          20,
+          16,
+          18,
+          21,
+          16,
+          20,
+          22
+        ],
+        "IP": 42,
+        "lead_time_days": 14,
+        "target_days": 30,
+        "moq": 500,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          22.0,
+          20.0,
+          16.0,
+          18.0,
+          21.0,
+          16.0,
+          20.0,
+          22.0
+        ],
+        "median": 20.0,
+        "mad": 2.0,
+        "clip_limit": 28.8956,
+        "W": 19.416666666666668,
+        "sigma": 2.445841952609133,
+        "d": 2.773809523809524,
+        "SS": 7,
+        "ROP": 46,
+        "OUT": 130,
+        "raw": 88,
+        "q1": 500,
+        "q": 500,
+        "cover_days": 1.1416309012875527,
+        "cap_step": {
+          "cap_remaining_before": "14.07",
+          "value": "7415.00",
+          "result": "deferred"
+        }
+      },
+      "cover": 1.1416309012875527
+    },
+    {
+      "item": "DEMO-2023",
+      "supplier": "SUP-B",
+      "status": "ORDER",
+      "qty": 552,
+      "wanted_qty": 552,
+      "unit_cost": "4.13",
+      "value": "2279.76",
+      "flags": [
+        "PACK_ROUNDED",
+        "STOCKOUT_RISK"
+      ],
+      "rules": [
+        "FPL006",
+        "FPL009"
+      ],
+      "rationale": "Forecast 111.5/week (15.93/day), lead 21 d, SS 63, IP 332, ROP 398, OUT 876, need 544, MOQ 1, pack 24, order 552.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          106,
+          130,
+          85,
+          115,
+          128,
+          84,
+          122,
+          117
+        ],
+        "IP": 332,
+        "lead_time_days": 21,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 24,
+        "n": 8,
+        "clipped": [
+          106.0,
+          130.0,
+          85.0,
+          115.0,
+          128.0,
+          84.0,
+          122.0,
+          117.0
+        ],
+        "median": 116.0,
+        "mad": 11.0,
+        "clip_limit": 164.9258,
+        "W": 111.52777777777777,
+        "sigma": 17.939879757520274,
+        "d": 15.932539682539682,
+        "SS": 63,
+        "ROP": 398,
+        "OUT": 876,
+        "raw": 544,
+        "q1": 544,
+        "q": 552,
+        "cover_days": -0.1621419676214185,
+        "cap_step": {
+          "cap_remaining_before": "14997.22",
+          "value": "2279.76",
+          "result": "fits"
+        }
+      },
+      "cover": -0.1621419676214185
+    },
+    {
+      "item": "DEMO-2026",
+      "supplier": "SUP-B",
+      "status": "ORDER",
+      "qty": 372,
+      "wanted_qty": 372,
+      "unit_cost": "10.67",
+      "value": "3969.24",
+      "flags": [
+        "OUTLIER_CLIPPED",
+        "PACK_ROUNDED"
+      ],
+      "rules": [
+        "FPL003",
+        "FPL006"
+      ],
+      "rationale": "Forecast 113.1/week (16.16/day), lead 7 d, SS 24, IP 115, ROP 138, OUT 477, need 362, MOQ 1, pack 12, order 372.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          103,
+          126,
+          110,
+          113,
+          96,
+          141,
+          110,
+          111
+        ],
+        "IP": 115,
+        "lead_time_days": 7,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 12,
+        "n": 8,
+        "clipped": [
+          103.0,
+          126.0,
+          110.0,
+          113.0,
+          96.0,
+          132.739,
+          110.0,
+          111.0
+        ],
+        "median": 110.5,
+        "mad": 5.0,
+        "clip_limit": 132.739,
+        "W": 113.09538888888889,
+        "sigma": 11.765501057116099,
+        "d": 16.15648412698413,
+        "SS": 24,
+        "ROP": 138,
+        "OUT": 477,
+        "raw": 362,
+        "q1": 362,
+        "q": 372,
+        "cover_days": 0.11788524632844245,
+        "cap_step": {
+          "cap_remaining_before": "12717.46",
+          "value": "3969.24",
+          "result": "fits"
+        }
+      },
+      "cover": 0.11788524632844245
+    },
+    {
+      "item": "DEMO-2028",
+      "supplier": "SUP-B",
+      "status": "ORDER",
+      "qty": 1214,
+      "wanted_qty": 1214,
+      "unit_cost": "10.27",
+      "value": "12467.78",
+      "flags": [
+        "STOCKOUT_RISK"
+      ],
+      "rules": [
+        "FPL009"
+      ],
+      "rationale": "Forecast 158.3/week (22.62/day), lead 21 d, SS 60, IP 0, ROP 535, OUT 1214, need 1214, MOQ 1, pack 1, order 1214.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          174,
+          143,
+          182,
+          167,
+          137,
+          179,
+          150,
+          152
+        ],
+        "IP": 0,
+        "lead_time_days": 21,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          174.0,
+          143.0,
+          182.0,
+          167.0,
+          137.0,
+          179.0,
+          150.0,
+          152.0
+        ],
+        "median": 159.5,
+        "mad": 15.5,
+        "clip_limit": 228.4409,
+        "W": 158.30555555555554,
+        "sigma": 17.196345126633325,
+        "d": 22.615079365079364,
+        "SS": 60,
+        "ROP": 535,
+        "OUT": 1214,
+        "raw": 1214,
+        "q1": 1214,
+        "q": 1214,
+        "cover_days": -21.0,
+        "cap_step": {
+          "cap_remaining_before": "27465",
+          "value": "12467.78",
+          "result": "fits"
+        }
+      },
+      "cover": -21.0
+    },
+    {
+      "item": "DEMO-2032",
+      "supplier": "SUP-B",
+      "status": "CAPPED",
+      "qty": 569,
+      "wanted_qty": 1320,
+      "unit_cost": "15.35",
+      "value": "8734.15",
+      "flags": [],
+      "rules": [
+        "FPL007"
+      ],
+      "rationale": "Forecast 198.0/week (28.28/day), lead 14 d, SS 73, IP 422, ROP 469, OUT 1742, need 1320, MOQ 1, pack 1, order 1320. Capped to 569 (shortfall 751).",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          150,
+          227,
+          200,
+          226,
+          191,
+          176,
+          208,
+          194
+        ],
+        "IP": 422,
+        "lead_time_days": 14,
+        "target_days": 45,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          150.0,
+          227.0,
+          200.0,
+          226.0,
+          191.0,
+          176.0,
+          208.0,
+          194.0
+        ],
+        "median": 197.0,
+        "mad": 16.0,
+        "clip_limit": 268.1648,
+        "W": 197.97222222222223,
+        "sigma": 25.534290669607408,
+        "d": 28.28174603174603,
+        "SS": 73,
+        "ROP": 469,
+        "OUT": 1742,
+        "raw": 1320,
+        "q1": 1320,
+        "q": 1320,
+        "cover_days": 0.9212852532622418,
+        "cap_step": {
+          "cap_remaining_before": "8748.22",
+          "value": "20262.00",
+          "result": "capped to 569, shortfall 751"
+        }
+      },
+      "cover": 0.9212852532622418
+    },
+    {
+      "item": "DEMO-2035",
+      "supplier": "SUP-B",
+      "status": "DEFERRED_CAP",
+      "qty": 0,
+      "wanted_qty": 181,
+      "unit_cost": "15.46",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL008"
+      ],
+      "rationale": "Forecast 39.6/week (5.66/day), lead 21 d, SS 21, IP 129, ROP 140, OUT 310, need 181, MOQ 1, pack 1, order 181. Deferred: cap left 1.38 cannot buy the MOQ and pack.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          41,
+          32,
+          48,
+          43,
+          30,
+          43,
+          42,
+          38
+        ],
+        "IP": 129,
+        "lead_time_days": 21,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          41.0,
+          32.0,
+          48.0,
+          43.0,
+          30.0,
+          43.0,
+          42.0,
+          38.0
+        ],
+        "median": 41.5,
+        "mad": 2.5,
+        "clip_limit": 52.6195,
+        "W": 39.638888888888886,
+        "sigma": 6.022280061808579,
+        "d": 5.662698412698412,
+        "SS": 21,
+        "ROP": 140,
+        "OUT": 310,
+        "raw": 181,
+        "q1": 181,
+        "q": 181,
+        "cover_days": 1.7806587245970587,
+        "cap_step": {
+          "cap_remaining_before": "1.38",
+          "value": "2798.26",
+          "result": "deferred"
+        }
+      },
+      "cover": 1.7806587245970587
+    },
+    {
+      "item": "DEMO-2038",
+      "supplier": "SUP-B",
+      "status": "CAPPED",
+      "qty": 1,
+      "wanted_qty": 468,
+      "unit_cost": "1.83",
+      "value": "1.83",
+      "flags": [],
+      "rules": [
+        "FPL007"
+      ],
+      "rationale": "Forecast 103.1/week (14.73/day), lead 14 d, SS 48, IP 229, ROP 255, OUT 697, need 468, MOQ 1, pack 1, order 468. Capped to 1 (shortfall 467).",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          127,
+          106,
+          123,
+          123,
+          91,
+          78,
+          106,
+          106
+        ],
+        "IP": 229,
+        "lead_time_days": 14,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          127.0,
+          106.0,
+          123.0,
+          123.0,
+          91.0,
+          78.0,
+          106.0,
+          106.0
+        ],
+        "median": 106.0,
+        "mad": 16.0,
+        "clip_limit": 177.1648,
+        "W": 103.13888888888889,
+        "sigma": 16.945290116809954,
+        "d": 14.734126984126984,
+        "SS": 48,
+        "ROP": 255,
+        "OUT": 697,
+        "raw": 468,
+        "q1": 468,
+        "q": 468,
+        "cover_days": 1.5421492054942099,
+        "cap_step": {
+          "cap_remaining_before": "3.21",
+          "value": "856.44",
+          "result": "capped to 1, shortfall 467"
+        }
+      },
+      "cover": 1.5421492054942099
+    },
+    {
+      "item": "DEMO-2003",
+      "supplier": "SUP-C",
+      "status": "ORDER",
+      "qty": 381,
+      "wanted_qty": 381,
+      "unit_cost": "5.8",
+      "value": "2209.8",
+      "flags": [
+        "OUTLIER_CLIPPED",
+        "NO_CAP"
+      ],
+      "rules": [
+        "FPL003",
+        "FPL012"
+      ],
+      "rationale": "Forecast 79.7/week (11.39/day), lead 14 d, SS 52, IP 172, ROP 212, OUT 553, need 381, MOQ 1, pack 1, order 381.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          53,
+          64,
+          75,
+          72,
+          78,
+          550,
+          64,
+          82
+        ],
+        "IP": 172,
+        "lead_time_days": 14,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          53.0,
+          64.0,
+          75.0,
+          72.0,
+          78.0,
+          113.53020000000001,
+          64.0,
+          82.0
+        ],
+        "median": 73.5,
+        "mad": 9.0,
+        "clip_limit": 113.53020000000001,
+        "W": 79.69947777777777,
+        "sigma": 18.036802151771333,
+        "d": 11.385639682539681,
+        "SS": 52,
+        "ROP": 212,
+        "OUT": 553,
+        "raw": 381,
+        "q1": 381,
+        "q": 381,
+        "cover_days": 1.106748921957248
+      },
+      "cover": 1.106748921957248
+    },
+    {
+      "item": "DEMO-2006",
+      "supplier": "SUP-C",
+      "status": "SKIPPED_NO_HISTORY",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "12.29",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL001"
+      ],
+      "rationale": "No history: 2 week(s) of data, need 4. No suggestion.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          66,
+          61
+        ],
+        "IP": 50,
+        "lead_time_days": 14,
+        "target_days": 45,
+        "moq": 1,
+        "pack_multiple": 1
+      },
+      "cover": null
+    },
+    {
+      "item": "DEMO-2009",
+      "supplier": "SUP-C",
+      "status": "ORDER",
+      "qty": 95,
+      "wanted_qty": 95,
+      "unit_cost": "2.1",
+      "value": "199.5",
+      "flags": [
+        "LOW_CONF",
+        "NO_CAP"
+      ],
+      "rules": [
+        "FPL002",
+        "FPL012"
+      ],
+      "rationale": "Forecast 31.0/week (4.43/day), lead 14 d, SS 3, IP 63, ROP 65, OUT 158, need 95, MOQ 1, pack 1, order 95.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          30,
+          32,
+          30,
+          31,
+          32
+        ],
+        "IP": 63,
+        "lead_time_days": 14,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 5,
+        "clipped": [
+          30.0,
+          32.0,
+          30.0,
+          31.0,
+          32.0
+        ],
+        "median": null,
+        "mad": null,
+        "clip_limit": null,
+        "W": 31.0,
+        "sigma": 1.0,
+        "d": 4.428571428571429,
+        "SS": 3,
+        "ROP": 65,
+        "OUT": 158,
+        "raw": 95,
+        "q1": 95,
+        "q": 95,
+        "cover_days": 0.22580645161290322
+      },
+      "cover": 0.22580645161290322
+    },
+    {
+      "item": "DEMO-2012",
+      "supplier": "SUP-C",
+      "status": "NO_ORDER_NEEDED",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "13.34",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL004"
+      ],
+      "rationale": "Stock 1104 is above the reorder point 253. No order.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          108,
+          121,
+          96,
+          102,
+          125,
+          103,
+          117,
+          114
+        ],
+        "IP": 1104,
+        "lead_time_days": 14,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          108.0,
+          121.0,
+          96.0,
+          102.0,
+          125.0,
+          103.0,
+          117.0,
+          114.0
+        ],
+        "median": 111.0,
+        "mad": 8.5,
+        "clip_limit": 148.8063,
+        "W": 111.66666666666667,
+        "sigma": 10.138328969101085,
+        "d": 15.952380952380953,
+        "SS": 29,
+        "ROP": 253,
+        "OUT": 588
+      },
+      "cover": null
+    },
+    {
+      "item": "DEMO-2015",
+      "supplier": "SUP-C",
+      "status": "NO_ORDER_NEEDED",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "19.12",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL004"
+      ],
+      "rationale": "Stock 1676 is above the reorder point 200. No order.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          174,
+          180,
+          156,
+          191,
+          171,
+          164,
+          150,
+          186
+        ],
+        "IP": 1676,
+        "lead_time_days": 7,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          174.0,
+          180.0,
+          156.0,
+          191.0,
+          171.0,
+          164.0,
+          150.0,
+          186.0
+        ],
+        "median": 172.5,
+        "mad": 11.0,
+        "clip_limit": 221.4258,
+        "W": 170.63888888888889,
+        "sigma": 14.2828568570857,
+        "d": 24.376984126984127,
+        "SS": 29,
+        "ROP": 200,
+        "OUT": 712
+      },
+      "cover": null
+    },
+    {
+      "item": "DEMO-2021",
+      "supplier": "SUP-C",
+      "status": "ORDER",
+      "qty": 500,
+      "wanted_qty": 500,
+      "unit_cost": "12.77",
+      "value": "6385.00",
+      "flags": [
+        "MOQ_DRIVEN",
+        "NO_CAP"
+      ],
+      "rules": [
+        "FPL005",
+        "FPL012"
+      ],
+      "rationale": "Forecast 20.5/week (2.93/day), lead 14 d, SS 11, IP 46, ROP 52, OUT 140, need 94, MOQ 500, pack 1, order 500.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          22,
+          20,
+          17,
+          25,
+          18,
+          17,
+          27,
+          18
+        ],
+        "IP": 46,
+        "lead_time_days": 14,
+        "target_days": 30,
+        "moq": 500,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          22.0,
+          20.0,
+          17.0,
+          25.0,
+          18.0,
+          17.0,
+          27.0,
+          18.0
+        ],
+        "median": 19.0,
+        "mad": 2.0,
+        "clip_limit": 27.8956,
+        "W": 20.5,
+        "sigma": 3.8172540616821107,
+        "d": 2.9285714285714284,
+        "SS": 11,
+        "ROP": 52,
+        "OUT": 140,
+        "raw": 94,
+        "q1": 500,
+        "q": 500,
+        "cover_days": 1.707317073170732
+      },
+      "cover": 1.707317073170732
+    },
+    {
+      "item": "DEMO-2024",
+      "supplier": "SUP-C",
+      "status": "ORDER",
+      "qty": 696,
+      "wanted_qty": 696,
+      "unit_cost": "17.09",
+      "value": "11894.64",
+      "flags": [
+        "PACK_ROUNDED",
+        "STOCKOUT_RISK",
+        "NO_CAP"
+      ],
+      "rules": [
+        "FPL006",
+        "FPL009",
+        "FPL012"
+      ],
+      "rationale": "Forecast 212.3/week (30.33/day), lead 7 d, SS 46, IP 207, ROP 259, OUT 896, need 689, MOQ 1, pack 24, order 696.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          212,
+          182,
+          229,
+          166,
+          213,
+          212,
+          220,
+          230
+        ],
+        "IP": 207,
+        "lead_time_days": 7,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 24,
+        "n": 8,
+        "clipped": [
+          212.0,
+          182.0,
+          229.0,
+          166.0,
+          213.0,
+          212.0,
+          220.0,
+          230.0
+        ],
+        "median": 212.5,
+        "mad": 12.0,
+        "clip_limit": 265.8736,
+        "W": 212.33333333333334,
+        "sigma": 22.570524394186577,
+        "d": 30.333333333333336,
+        "SS": 46,
+        "ROP": 259,
+        "OUT": 896,
+        "raw": 689,
+        "q1": 689,
+        "q": 696,
+        "cover_days": -0.17582417582417612
+      },
+      "cover": -0.17582417582417612
+    },
+    {
+      "item": "DEMO-2027",
+      "supplier": "SUP-C",
+      "status": "ORDER",
+      "qty": 696,
+      "wanted_qty": 696,
+      "unit_cost": "18.19",
+      "value": "12660.24",
+      "flags": [
+        "PACK_ROUNDED",
+        "STOCKOUT_RISK",
+        "NO_CAP"
+      ],
+      "rules": [
+        "FPL006",
+        "FPL009",
+        "FPL012"
+      ],
+      "rationale": "Forecast 150.8/week (21.54/day), lead 7 d, SS 45, IP 150, ROP 196, OUT 843, need 693, MOQ 1, pack 24, order 696.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          175,
+          168,
+          130,
+          119,
+          166,
+          165,
+          128,
+          167
+        ],
+        "IP": 150,
+        "lead_time_days": 7,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 24,
+        "n": 8,
+        "clipped": [
+          175.0,
+          168.0,
+          130.0,
+          119.0,
+          166.0,
+          165.0,
+          128.0,
+          167.0
+        ],
+        "median": 165.5,
+        "mad": 6.0,
+        "clip_limit": 192.1868,
+        "W": 150.80555555555554,
+        "sigma": 22.435622185648047,
+        "d": 21.54365079365079,
+        "SS": 45,
+        "ROP": 196,
+        "OUT": 843,
+        "raw": 693,
+        "q1": 693,
+        "q": 696,
+        "cover_days": -0.03739178485908949
+      },
+      "cover": -0.03739178485908949
+    },
+    {
+      "item": "DEMO-2030",
+      "supplier": "SUP-C",
+      "status": "ERROR",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": null,
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL010"
+      ],
+      "rationale": "Bad data: pack_multiple <= 0.",
+      "calc": {
+        "problems": [
+          "pack_multiple <= 0"
+        ]
+      },
+      "cover": null
+    },
+    {
+      "item": "DEMO-2031",
+      "supplier": "SUP-C",
+      "status": "ERROR",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": null,
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL010"
+      ],
+      "rationale": "Bad data: on_hand < 0.",
+      "calc": {
+        "problems": [
+          "on_hand < 0"
+        ]
+      },
+      "cover": null
+    },
+    {
+      "item": "DEMO-2033",
+      "supplier": "SUP-C",
+      "status": "ORDER",
+      "qty": 474,
+      "wanted_qty": 474,
+      "unit_cost": "2.83",
+      "value": "1341.42",
+      "flags": [
+        "OUTLIER_CLIPPED",
+        "NO_CAP"
+      ],
+      "rules": [
+        "FPL003",
+        "FPL012"
+      ],
+      "rationale": "Forecast 141.9/week (20.27/day), lead 21 d, SS 87, IP 465, ROP 513, OUT 939, need 474, MOQ 1, pack 1, order 474.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          149,
+          124,
+          196,
+          168,
+          128,
+          148,
+          131,
+          126
+        ],
+        "IP": 465,
+        "lead_time_days": 21,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          149.0,
+          124.0,
+          195.0975,
+          168.0,
+          128.0,
+          148.0,
+          131.0,
+          126.0
+        ],
+        "median": 139.5,
+        "mad": 12.5,
+        "clip_limit": 195.0975,
+        "W": 141.8692361111111,
+        "sigma": 24.90098662121285,
+        "d": 20.267033730158726,
+        "SS": 87,
+        "ROP": 513,
+        "OUT": 939,
+        "raw": 474,
+        "q1": 474,
+        "q": 474,
+        "cover_days": 1.943663398953561
+      },
+      "cover": 1.943663398953561
+    },
+    {
+      "item": "DEMO-2036",
+      "supplier": "SUP-C",
+      "status": "ORDER",
+      "qty": 466,
+      "wanted_qty": 466,
+      "unit_cost": "18.72",
+      "value": "8723.52",
+      "flags": [
+        "NO_CAP"
+      ],
+      "rules": [
+        "FPL012"
+      ],
+      "rationale": "Forecast 141.4/week (20.20/day), lead 21 d, SS 72, IP 455, ROP 497, OUT 921, need 466, MOQ 1, pack 1, order 466.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          169,
+          138,
+          122,
+          116,
+          175,
+          143,
+          142,
+          136
+        ],
+        "IP": 455,
+        "lead_time_days": 21,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          169.0,
+          138.0,
+          122.0,
+          116.0,
+          175.0,
+          143.0,
+          142.0,
+          136.0
+        ],
+        "median": 140.0,
+        "mad": 11.0,
+        "clip_limit": 188.9258,
+        "W": 141.38888888888889,
+        "sigma": 20.507402844547904,
+        "d": 20.1984126984127,
+        "SS": 72,
+        "ROP": 497,
+        "OUT": 921,
+        "raw": 466,
+        "q1": 466,
+        "q": 466,
+        "cover_days": 1.5265225933202347
+      },
+      "cover": 1.5265225933202347
+    },
+    {
+      "item": "DEMO-2039",
+      "supplier": "SUP-C",
+      "status": "ORDER",
+      "qty": 604,
+      "wanted_qty": 604,
+      "unit_cost": "9.7",
+      "value": "5858.8",
+      "flags": [
+        "NO_CAP"
+      ],
+      "rules": [
+        "FPL012"
+      ],
+      "rationale": "Forecast 90.7/week (12.96/day), lead 14 d, SS 32, IP 193, ROP 214, OUT 797, need 604, MOQ 1, pack 1, order 604.",
+      "calc": {
+        "as_of": "2026-04-02",
+        "window_end": "2026-03-30",
+        "weeks": 8,
+        "z": 2.0,
+        "series": [
+          83,
+          88,
+          78,
+          75,
+          102,
+          83,
+          87,
+          107
+        ],
+        "IP": 193,
+        "lead_time_days": 14,
+        "target_days": 45,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 8,
+        "clipped": [
+          83.0,
+          88.0,
+          78.0,
+          75.0,
+          102.0,
+          83.0,
+          87.0,
+          107.0
+        ],
+        "median": 85.0,
+        "mad": 5.0,
+        "clip_limit": 107.239,
+        "W": 90.72222222222223,
+        "sigma": 11.192312412672242,
+        "d": 12.96031746031746,
+        "SS": 32,
+        "ROP": 214,
+        "OUT": 797,
+        "raw": 604,
+        "q1": 604,
+        "q": 604,
+        "cover_days": 0.8916105327617871
+      },
+      "cover": 0.8916105327617871
+    }
+  ]
+}

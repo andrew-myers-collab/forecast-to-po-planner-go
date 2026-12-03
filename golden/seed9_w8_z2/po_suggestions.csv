@@ -1,0 +1,41 @@
+item,supplier,status,qty,unit_cost,value,flags,rules,rationale
+DEMO-2001,SUP-A,ORDER,655,19.71,12910.05,,,"Forecast 148.0/week (21.15/day), lead 21 d, SS 84, IP 508, ROP 529, OUT 1163, need 655, MOQ 1, pack 1, order 655."
+DEMO-2004,SUP-A,SKIPPED_NO_HISTORY,0,4.34,0,STOCKOUT_RISK,FPL001;FPL009,"No history: 2 week(s) of data, need 4. No suggestion. No stock and nothing on order: stockout risk."
+DEMO-2007,SUP-A,ORDER,459,3.15,1445.85,LOW_CONF,FPL002,"Forecast 139.8/week (19.97/day), lead 21 d, SS 67, IP 447, ROP 487, OUT 906, need 459, MOQ 1, pack 1, order 459."
+DEMO-2010,SUP-A,NO_ORDER_NEEDED,0,9.38,0,,FPL004,Stock 1059 is above the reorder point 398. No order.
+DEMO-2013,SUP-A,NO_ORDER_NEEDED,0,19.69,0,,FPL004,Stock 650 is above the reorder point 157. No order.
+DEMO-2016,SUP-A,NO_DEMAND,0,6.46,0,,FPL011,Forecast is 0. No order.
+DEMO-2019,SUP-A,ORDER,500,14.62,7310.00,MOQ_DRIVEN,FPL005,"Forecast 21.1/week (3.02/day), lead 14 d, SS 7, IP 46, ROP 50, OUT 140, need 94, MOQ 500, pack 1, order 500."
+DEMO-2022,SUP-A,ORDER,204,8.38,1709.52,PACK_ROUNDED;STOCKOUT_RISK,FPL006;FPL009,"Forecast 62.8/week (8.96/day), lead 7 d, SS 14, IP 62, ROP 77, OUT 265, need 203, MOQ 1, pack 12, order 204."
+DEMO-2025,SUP-A,ORDER,84,2.69,225.96,PACK_ROUNDED;STOCKOUT_RISK,FPL006;FPL009,"Forecast 23.0/week (3.29/day), lead 14 d, SS 8, IP 45, ROP 54, OUT 123, need 78, MOQ 1, pack 12, order 84."
+DEMO-2029,SUP-A,ORDER,1011,2.87,2901.57,STOCKOUT_RISK,FPL009,"Forecast 128.9/week (18.41/day), lead 21 d, SS 72, IP 0, ROP 459, OUT 1011, need 1011, MOQ 1, pack 1, order 1011."
+DEMO-2034,SUP-A,ORDER,557,16.23,9040.11,,,"Forecast 176.2/week (25.18/day), lead 7 d, SS 50, IP 198, ROP 227, OUT 755, need 557, MOQ 1, pack 1, order 557."
+DEMO-2037,SUP-A,ORDER,580,5.38,3120.40,,,"Forecast 128.1/week (18.30/day), lead 7 d, SS 53, IP 151, ROP 182, OUT 731, need 580, MOQ 1, pack 1, order 580."
+DEMO-2040,SUP-A,ORDER,590,18.92,11162.80,,,"Forecast 177.4/week (25.35/day), lead 21 d, SS 104, IP 579, ROP 637, OUT 1169, need 590, MOQ 1, pack 1, order 590."
+DEMO-2002,SUP-B,DEFERRED_CAP,0,9.65,0,,FPL008,"Forecast 43.6/week (6.23/day), lead 14 d, SS 17, IP 101, ROP 105, OUT 236, need 135, MOQ 1, pack 1, order 135. Deferred: cap left 1.38 cannot buy the MOQ and pack."
+DEMO-2005,SUP-B,SKIPPED_NO_HISTORY,0,19.66,0,,FPL001,"No history: 2 week(s) of data, need 4. No suggestion."
+DEMO-2008,SUP-B,CAPPED,3,3.62,10.86,LOW_CONF,FPL002;FPL007,"Forecast 63.8/week (9.11/day), lead 7 d, SS 28, IP 76, ROP 92, OUT 366, need 290, MOQ 1, pack 1, order 290. Capped to 3 (shortfall 287)."
+DEMO-2011,SUP-B,NO_ORDER_NEEDED,0,15.63,0,,FPL004,Stock 757 is above the reorder point 92. No order.
+DEMO-2014,SUP-B,NO_ORDER_NEEDED,0,15.16,0,,FPL004,Stock 781 is above the reorder point 106. No order.
+DEMO-2017,SUP-B,NO_DEMAND,0,5.24,0,,FPL011,Forecast is 0. No order.
+DEMO-2018,SUP-B,DEFERRED_CAP,0,6.47,0,MOQ_DRIVEN,FPL005;FPL008,"Forecast 18.6/week (2.65/day), lead 14 d, SS 7, IP 40, ROP 45, OUT 124, need 84, MOQ 500, pack 1, order 500. Deferred: cap left 14.07 cannot buy the MOQ and pack."
+DEMO-2020,SUP-B,DEFERRED_CAP,0,14.83,0,MOQ_DRIVEN,FPL005;FPL008,"Forecast 19.4/week (2.77/day), lead 14 d, SS 7, IP 42, ROP 46, OUT 130, need 88, MOQ 500, pack 1, order 500. Deferred: cap left 14.07 cannot buy the MOQ and pack."
+DEMO-2023,SUP-B,ORDER,552,4.13,2279.76,PACK_ROUNDED;STOCKOUT_RISK,FPL006;FPL009,"Forecast 111.5/week (15.93/day), lead 21 d, SS 63, IP 332, ROP 398, OUT 876, need 544, MOQ 1, pack 24, order 552."
+DEMO-2026,SUP-B,ORDER,372,10.67,3969.24,OUTLIER_CLIPPED;PACK_ROUNDED,FPL003;FPL006,"Forecast 113.1/week (16.16/day), lead 7 d, SS 24, IP 115, ROP 138, OUT 477, need 362, MOQ 1, pack 12, order 372."
+DEMO-2028,SUP-B,ORDER,1214,10.27,12467.78,STOCKOUT_RISK,FPL009,"Forecast 158.3/week (22.62/day), lead 21 d, SS 60, IP 0, ROP 535, OUT 1214, need 1214, MOQ 1, pack 1, order 1214."
+DEMO-2032,SUP-B,CAPPED,569,15.35,8734.15,,FPL007,"Forecast 198.0/week (28.28/day), lead 14 d, SS 73, IP 422, ROP 469, OUT 1742, need 1320, MOQ 1, pack 1, order 1320. Capped to 569 (shortfall 751)."
+DEMO-2035,SUP-B,DEFERRED_CAP,0,15.46,0,,FPL008,"Forecast 39.6/week (5.66/day), lead 21 d, SS 21, IP 129, ROP 140, OUT 310, need 181, MOQ 1, pack 1, order 181. Deferred: cap left 1.38 cannot buy the MOQ and pack."
+DEMO-2038,SUP-B,CAPPED,1,1.83,1.83,,FPL007,"Forecast 103.1/week (14.73/day), lead 14 d, SS 48, IP 229, ROP 255, OUT 697, need 468, MOQ 1, pack 1, order 468. Capped to 1 (shortfall 467)."
+DEMO-2003,SUP-C,ORDER,381,5.8,2209.8,OUTLIER_CLIPPED;NO_CAP,FPL003;FPL012,"Forecast 79.7/week (11.39/day), lead 14 d, SS 52, IP 172, ROP 212, OUT 553, need 381, MOQ 1, pack 1, order 381."
+DEMO-2006,SUP-C,SKIPPED_NO_HISTORY,0,12.29,0,,FPL001,"No history: 2 week(s) of data, need 4. No suggestion."
+DEMO-2009,SUP-C,ORDER,95,2.1,199.5,LOW_CONF;NO_CAP,FPL002;FPL012,"Forecast 31.0/week (4.43/day), lead 14 d, SS 3, IP 63, ROP 65, OUT 158, need 95, MOQ 1, pack 1, order 95."
+DEMO-2012,SUP-C,NO_ORDER_NEEDED,0,13.34,0,,FPL004,Stock 1104 is above the reorder point 253. No order.
+DEMO-2015,SUP-C,NO_ORDER_NEEDED,0,19.12,0,,FPL004,Stock 1676 is above the reorder point 200. No order.
+DEMO-2021,SUP-C,ORDER,500,12.77,6385.00,MOQ_DRIVEN;NO_CAP,FPL005;FPL012,"Forecast 20.5/week (2.93/day), lead 14 d, SS 11, IP 46, ROP 52, OUT 140, need 94, MOQ 500, pack 1, order 500."
+DEMO-2024,SUP-C,ORDER,696,17.09,11894.64,PACK_ROUNDED;STOCKOUT_RISK;NO_CAP,FPL006;FPL009;FPL012,"Forecast 212.3/week (30.33/day), lead 7 d, SS 46, IP 207, ROP 259, OUT 896, need 689, MOQ 1, pack 24, order 696."
+DEMO-2027,SUP-C,ORDER,696,18.19,12660.24,PACK_ROUNDED;STOCKOUT_RISK;NO_CAP,FPL006;FPL009;FPL012,"Forecast 150.8/week (21.54/day), lead 7 d, SS 45, IP 150, ROP 196, OUT 843, need 693, MOQ 1, pack 24, order 696."
+DEMO-2030,SUP-C,ERROR,0,,0,,FPL010,Bad data: pack_multiple <= 0.
+DEMO-2031,SUP-C,ERROR,0,,0,,FPL010,Bad data: on_hand < 0.
+DEMO-2033,SUP-C,ORDER,474,2.83,1341.42,OUTLIER_CLIPPED;NO_CAP,FPL003;FPL012,"Forecast 141.9/week (20.27/day), lead 21 d, SS 87, IP 465, ROP 513, OUT 939, need 474, MOQ 1, pack 1, order 474."
+DEMO-2036,SUP-C,ORDER,466,18.72,8723.52,NO_CAP,FPL012,"Forecast 141.4/week (20.20/day), lead 21 d, SS 72, IP 455, ROP 497, OUT 921, need 466, MOQ 1, pack 1, order 466."
+DEMO-2039,SUP-C,ORDER,604,9.7,5858.8,NO_CAP,FPL012,"Forecast 90.7/week (12.96/day), lead 14 d, SS 32, IP 193, ROP 214, OUT 797, need 604, MOQ 1, pack 1, order 604."

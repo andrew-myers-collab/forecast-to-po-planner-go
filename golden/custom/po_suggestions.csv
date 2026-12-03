@@ -1,0 +1,14 @@
+item,supplier,status,qty,unit_cost,value,flags,rules,rationale
+CASE-A,ACME-1,DEFERRED_CAP,0,2.50,0,PACK_ROUNDED;STOCKOUT_RISK,FPL006;FPL008;FPL009,"Forecast 70.0/week (10.00/day), lead 14 d, SS 0, IP 100, ROP 140, OUT 440, need 340, MOQ 400, pack 48, order 432. Deferred: cap left 76.90 cannot buy the MOQ and pack."
+CASE-B,ACME-1,CAPPED,72,10,720,PACK_ROUNDED;STOCKOUT_RISK,FPL006;FPL007;FPL009,"Forecast 35.0/week (5.00/day), lead 21 d, SS 0, IP 30, ROP 105, OUT 255, need 225, MOQ 1, pack 12, order 228. Capped to 72 (shortfall 156)."
+CASE-C,ACME-1,ORDER,36,0.10,3.60,STOCKOUT_RISK,FPL009,"Forecast 12.0/week (1.71/day), lead 7 d, SS 0, IP 0, ROP 12, OUT 36, need 36, MOQ 1, pack 1, order 36."
+CASE-H,ACME-1,ERROR,0,,0,,FPL010,Bad data: unreadable number.
+CASE-D,ACME-2,NO_DEMAND,0,3.333,0,,FPL011,Forecast is 0. No order.
+CASE-E,ACME-2,ORDER,198,4.5,891.0,PACK_ROUNDED;STOCKOUT_RISK;NO_CAP,FPL006;FPL009;FPL012,"Forecast 40.0/week (5.71/day), lead 14 d, SS 0, IP 5, ROP 80, OUT 200, need 195, MOQ 1, pack 6, order 198."
+CASE-J,ACME-2,ORDER,60,0.75,45.00,OUTLIER_CLIPPED;PACK_ROUNDED;STOCKOUT_RISK;NO_CAP,FPL003;FPL006;FPL009;FPL012,"Forecast 11.3/week (1.62/day), lead 7 d, SS 9, IP 5, ROP 21, OUT 55, need 50, MOQ 24, pack 12, order 60."
+CASE-F,ACME-3,ORDER,198,1.05,207.90,STOCKOUT_RISK,FPL009,"Forecast 25.0/week (3.57/day), lead 28 d, SS 0, IP 10, ROP 100, OUT 208, need 198, MOQ 1, pack 1, order 198."
+CASE-G,ACME-3,NO_ORDER_NEEDED,0,7.00,0,,FPL004,Stock 1000 is above the reorder point 100. No order.
+CASE-L,ACME-3,SKIPPED_NO_HISTORY,0,9.99,0,STOCKOUT_RISK,FPL001;FPL009,"No history: 2 week(s) of data, need 4. No suggestion. No stock and nothing on order: stockout risk."
+CASE-K,ACME-4,ERROR,0,,0,,FPL010,Bad data: unit_cost < 0.
+CASE-M,ACME-5,SKIPPED_NO_HISTORY,0,1.00,0,STOCKOUT_RISK,FPL001;FPL009,"No history: 0 week(s) of data, need 4. No suggestion. No stock and nothing on order: stockout risk."
+CASE-I,NOPE,ERROR,0,,0,,FPL010,Bad data: unknown supplier.

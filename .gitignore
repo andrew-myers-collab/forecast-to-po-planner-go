@@ -1,0 +1,8 @@
+demo_out/
+out/
+*.exe
+*.test
+*.out
+*.wasm
+.idea/
+.vscode/

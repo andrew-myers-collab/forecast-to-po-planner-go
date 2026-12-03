@@ -1,0 +1,701 @@
+{
+  "as_of": "2026-03-30",
+  "weeks": 12,
+  "z": 1.65,
+  "suppliers": {
+    "ACME-1": {
+      "cap": "800.5",
+      "uncapped_value": "3363.60",
+      "allocated_value": "723.60"
+    },
+    "ACME-2": {
+      "cap": null,
+      "uncapped_value": "936.00",
+      "allocated_value": "936.00"
+    },
+    "ACME-3": {
+      "cap": "1500.00",
+      "uncapped_value": "207.90",
+      "allocated_value": "207.90"
+    },
+    "ACME-4": {
+      "cap": "10",
+      "uncapped_value": "0",
+      "allocated_value": "0"
+    },
+    "ACME-5": {
+      "cap": "250.00",
+      "uncapped_value": "0",
+      "allocated_value": "0.00"
+    }
+  },
+  "rows": [
+    {
+      "item": "CASE-A",
+      "supplier": "ACME-1",
+      "status": "DEFERRED_CAP",
+      "qty": 0,
+      "wanted_qty": 432,
+      "unit_cost": "2.50",
+      "value": "0",
+      "flags": [
+        "PACK_ROUNDED",
+        "STOCKOUT_RISK"
+      ],
+      "rules": [
+        "FPL006",
+        "FPL008",
+        "FPL009"
+      ],
+      "rationale": "Forecast 70.0/week (10.00/day), lead 14 d, SS 0, IP 100, ROP 140, OUT 440, need 340, MOQ 400, pack 48, order 432. Deferred: cap left 76.90 cannot buy the MOQ and pack.",
+      "calc": {
+        "as_of": "2026-03-30",
+        "window_end": "2026-03-30",
+        "weeks": 12,
+        "z": 1.65,
+        "series": [
+          70,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70
+        ],
+        "IP": 100,
+        "lead_time_days": 14,
+        "target_days": 30,
+        "moq": 400,
+        "pack_multiple": 48,
+        "n": 10,
+        "clipped": [
+          70.0,
+          70.0,
+          70.0,
+          70.0,
+          70.0,
+          70.0,
+          70.0,
+          70.0,
+          70.0,
+          70.0
+        ],
+        "median": 70.0,
+        "mad": 0.0,
+        "clip_limit": null,
+        "W": 70.0,
+        "sigma": 0.0,
+        "d": 10.0,
+        "SS": 0,
+        "ROP": 140,
+        "OUT": 440,
+        "raw": 340,
+        "q1": 400,
+        "q": 432,
+        "cover_days": -4.0,
+        "cap_step": {
+          "cap_remaining_before": "76.90",
+          "value": "1080.00",
+          "result": "deferred"
+        }
+      },
+      "cover": -4.0
+    },
+    {
+      "item": "CASE-B",
+      "supplier": "ACME-1",
+      "status": "CAPPED",
+      "qty": 72,
+      "wanted_qty": 228,
+      "unit_cost": "10",
+      "value": "720",
+      "flags": [
+        "PACK_ROUNDED",
+        "STOCKOUT_RISK"
+      ],
+      "rules": [
+        "FPL006",
+        "FPL007",
+        "FPL009"
+      ],
+      "rationale": "Forecast 35.0/week (5.00/day), lead 21 d, SS 0, IP 30, ROP 105, OUT 255, need 225, MOQ 1, pack 12, order 228. Capped to 72 (shortfall 156).",
+      "calc": {
+        "as_of": "2026-03-30",
+        "window_end": "2026-03-30",
+        "weeks": 12,
+        "z": 1.65,
+        "series": [
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35,
+          35
+        ],
+        "IP": 30,
+        "lead_time_days": 21,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 12,
+        "n": 10,
+        "clipped": [
+          35.0,
+          35.0,
+          35.0,
+          35.0,
+          35.0,
+          35.0,
+          35.0,
+          35.0,
+          35.0,
+          35.0
+        ],
+        "median": 35.0,
+        "mad": 0.0,
+        "clip_limit": null,
+        "W": 35.0,
+        "sigma": 0.0,
+        "d": 5.0,
+        "SS": 0,
+        "ROP": 105,
+        "OUT": 255,
+        "raw": 225,
+        "q1": 225,
+        "q": 228,
+        "cover_days": -15.0,
+        "cap_step": {
+          "cap_remaining_before": "800.5",
+          "value": "2280",
+          "result": "capped to 72, shortfall 156"
+        }
+      },
+      "cover": -15.0
+    },
+    {
+      "item": "CASE-C",
+      "supplier": "ACME-1",
+      "status": "ORDER",
+      "qty": 36,
+      "wanted_qty": 36,
+      "unit_cost": "0.10",
+      "value": "3.60",
+      "flags": [
+        "STOCKOUT_RISK"
+      ],
+      "rules": [
+        "FPL009"
+      ],
+      "rationale": "Forecast 12.0/week (1.71/day), lead 7 d, SS 0, IP 0, ROP 12, OUT 36, need 36, MOQ 1, pack 1, order 36.",
+      "calc": {
+        "as_of": "2026-03-30",
+        "window_end": "2026-03-30",
+        "weeks": 12,
+        "z": 1.65,
+        "series": [
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "IP": 0,
+        "lead_time_days": 7,
+        "target_days": 14,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 10,
+        "clipped": [
+          12.0,
+          12.0,
+          12.0,
+          12.0,
+          12.0,
+          12.0,
+          12.0,
+          12.0,
+          12.0,
+          12.0
+        ],
+        "median": 12.0,
+        "mad": 0.0,
+        "clip_limit": null,
+        "W": 12.0,
+        "sigma": 0.0,
+        "d": 1.7142857142857142,
+        "SS": 0,
+        "ROP": 12,
+        "OUT": 36,
+        "raw": 36,
+        "q1": 36,
+        "q": 36,
+        "cover_days": -7.0,
+        "cap_step": {
+          "cap_remaining_before": "80.5",
+          "value": "3.60",
+          "result": "fits"
+        }
+      },
+      "cover": -7.0
+    },
+    {
+      "item": "CASE-H",
+      "supplier": "ACME-1",
+      "status": "ERROR",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": null,
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL010"
+      ],
+      "rationale": "Bad data: unreadable number.",
+      "calc": {
+        "problems": [
+          "unreadable number"
+        ]
+      },
+      "cover": null
+    },
+    {
+      "item": "CASE-D",
+      "supplier": "ACME-2",
+      "status": "NO_DEMAND",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "3.333",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL011"
+      ],
+      "rationale": "Forecast is 0. No order.",
+      "calc": {
+        "as_of": "2026-03-30",
+        "window_end": "2026-03-30",
+        "weeks": 12,
+        "z": 1.65,
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "IP": 40,
+        "lead_time_days": 14,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 10,
+        "clipped": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "mad": 0.0,
+        "clip_limit": null,
+        "W": 0.0,
+        "sigma": 0.0
+      },
+      "cover": null
+    },
+    {
+      "item": "CASE-E",
+      "supplier": "ACME-2",
+      "status": "ORDER",
+      "qty": 198,
+      "wanted_qty": 198,
+      "unit_cost": "4.5",
+      "value": "891.0",
+      "flags": [
+        "PACK_ROUNDED",
+        "STOCKOUT_RISK",
+        "NO_CAP"
+      ],
+      "rules": [
+        "FPL006",
+        "FPL009",
+        "FPL012"
+      ],
+      "rationale": "Forecast 40.0/week (5.71/day), lead 14 d, SS 0, IP 5, ROP 80, OUT 200, need 195, MOQ 1, pack 6, order 198.",
+      "calc": {
+        "as_of": "2026-03-30",
+        "window_end": "2026-03-30",
+        "weeks": 12,
+        "z": 1.65,
+        "series": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "IP": 5,
+        "lead_time_days": 14,
+        "target_days": 21,
+        "moq": 1,
+        "pack_multiple": 6,
+        "n": 10,
+        "clipped": [
+          40.0,
+          40.0,
+          40.0,
+          40.0,
+          40.0,
+          40.0,
+          40.0,
+          40.0,
+          40.0,
+          40.0
+        ],
+        "median": 40.0,
+        "mad": 0.0,
+        "clip_limit": null,
+        "W": 40.0,
+        "sigma": 0.0,
+        "d": 5.714285714285714,
+        "SS": 0,
+        "ROP": 80,
+        "OUT": 200,
+        "raw": 195,
+        "q1": 195,
+        "q": 198,
+        "cover_days": -13.125
+      },
+      "cover": -13.125
+    },
+    {
+      "item": "CASE-J",
+      "supplier": "ACME-2",
+      "status": "ORDER",
+      "qty": 60,
+      "wanted_qty": 60,
+      "unit_cost": "0.75",
+      "value": "45.00",
+      "flags": [
+        "OUTLIER_CLIPPED",
+        "PACK_ROUNDED",
+        "STOCKOUT_RISK",
+        "NO_CAP"
+      ],
+      "rules": [
+        "FPL003",
+        "FPL006",
+        "FPL009",
+        "FPL012"
+      ],
+      "rationale": "Forecast 11.3/week (1.62/day), lead 7 d, SS 9, IP 5, ROP 21, OUT 55, need 50, MOQ 24, pack 12, order 60.",
+      "calc": {
+        "as_of": "2026-03-30",
+        "window_end": "2026-03-30",
+        "weeks": 12,
+        "z": 1.65,
+        "series": [
+          10,
+          12,
+          0,
+          11,
+          9,
+          10,
+          240,
+          13
+        ],
+        "IP": 5,
+        "lead_time_days": 7,
+        "target_days": 21,
+        "moq": 24,
+        "pack_multiple": 12,
+        "n": 8,
+        "clipped": [
+          10.0,
+          12.0,
+          0.0,
+          11.0,
+          9.0,
+          10.0,
+          17.1717,
+          13.0
+        ],
+        "median": 10.5,
+        "mad": 1.5,
+        "clip_limit": 17.1717,
+        "W": 11.31116388888889,
+        "sigma": 4.867439129838048,
+        "d": 1.6158805555555558,
+        "SS": 9,
+        "ROP": 21,
+        "OUT": 55,
+        "raw": 50,
+        "q1": 50,
+        "q": 60,
+        "cover_days": -3.9057118839573195
+      },
+      "cover": -3.9057118839573195
+    },
+    {
+      "item": "CASE-F",
+      "supplier": "ACME-3",
+      "status": "ORDER",
+      "qty": 198,
+      "wanted_qty": 198,
+      "unit_cost": "1.05",
+      "value": "207.90",
+      "flags": [
+        "STOCKOUT_RISK"
+      ],
+      "rules": [
+        "FPL009"
+      ],
+      "rationale": "Forecast 25.0/week (3.57/day), lead 28 d, SS 0, IP 10, ROP 100, OUT 208, need 198, MOQ 1, pack 1, order 198.",
+      "calc": {
+        "as_of": "2026-03-30",
+        "window_end": "2026-03-30",
+        "weeks": 12,
+        "z": 1.65,
+        "series": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25
+        ],
+        "IP": 10,
+        "lead_time_days": 28,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 10,
+        "clipped": [
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0
+        ],
+        "median": 25.0,
+        "mad": 0.0,
+        "clip_limit": null,
+        "W": 25.0,
+        "sigma": 0.0,
+        "d": 3.5714285714285716,
+        "SS": 0,
+        "ROP": 100,
+        "OUT": 208,
+        "raw": 198,
+        "q1": 198,
+        "q": 198,
+        "cover_days": -25.2,
+        "cap_step": {
+          "cap_remaining_before": "1500.00",
+          "value": "207.90",
+          "result": "fits"
+        }
+      },
+      "cover": -25.2
+    },
+    {
+      "item": "CASE-G",
+      "supplier": "ACME-3",
+      "status": "NO_ORDER_NEEDED",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "7.00",
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL004"
+      ],
+      "rationale": "Stock 1000 is above the reorder point 100. No order.",
+      "calc": {
+        "as_of": "2026-03-30",
+        "window_end": "2026-03-30",
+        "weeks": 12,
+        "z": 1.65,
+        "series": [
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+        ],
+        "IP": 1000,
+        "lead_time_days": 14,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1,
+        "n": 10,
+        "clipped": [
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0
+        ],
+        "median": 50.0,
+        "mad": 0.0,
+        "clip_limit": null,
+        "W": 50.0,
+        "sigma": 0.0,
+        "d": 7.142857142857143,
+        "SS": 0,
+        "ROP": 100,
+        "OUT": 315
+      },
+      "cover": null
+    },
+    {
+      "item": "CASE-L",
+      "supplier": "ACME-3",
+      "status": "SKIPPED_NO_HISTORY",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "9.99",
+      "value": "0",
+      "flags": [
+        "STOCKOUT_RISK"
+      ],
+      "rules": [
+        "FPL001",
+        "FPL009"
+      ],
+      "rationale": "No history: 2 week(s) of data, need 4. No suggestion. No stock and nothing on order: stockout risk.",
+      "calc": {
+        "as_of": "2026-03-30",
+        "window_end": "2026-03-30",
+        "weeks": 12,
+        "z": 1.65,
+        "series": [
+          5,
+          7
+        ],
+        "IP": 0,
+        "lead_time_days": 14,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1
+      },
+      "cover": null
+    },
+    {
+      "item": "CASE-K",
+      "supplier": "ACME-4",
+      "status": "ERROR",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": null,
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL010"
+      ],
+      "rationale": "Bad data: unit_cost < 0.",
+      "calc": {
+        "problems": [
+          "unit_cost < 0"
+        ]
+      },
+      "cover": null
+    },
+    {
+      "item": "CASE-M",
+      "supplier": "ACME-5",
+      "status": "SKIPPED_NO_HISTORY",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": "1.00",
+      "value": "0",
+      "flags": [
+        "STOCKOUT_RISK"
+      ],
+      "rules": [
+        "FPL001",
+        "FPL009"
+      ],
+      "rationale": "No history: 0 week(s) of data, need 4. No suggestion. No stock and nothing on order: stockout risk.",
+      "calc": {
+        "as_of": "2026-03-30",
+        "window_end": "2026-03-30",
+        "weeks": 12,
+        "z": 1.65,
+        "series": [],
+        "IP": 0,
+        "lead_time_days": 14,
+        "target_days": 30,
+        "moq": 1,
+        "pack_multiple": 1
+      },
+      "cover": null
+    },
+    {
+      "item": "CASE-I",
+      "supplier": "NOPE",
+      "status": "ERROR",
+      "qty": 0,
+      "wanted_qty": 0,
+      "unit_cost": null,
+      "value": "0",
+      "flags": [],
+      "rules": [
+        "FPL010"
+      ],
+      "rationale": "Bad data: unknown supplier.",
+      "calc": {
+        "problems": [
+          "unknown supplier"
+        ]
+      },
+      "cover": null
+    }
+  ]
+}

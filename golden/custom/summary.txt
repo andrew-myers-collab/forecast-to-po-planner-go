@@ -1,0 +1,24 @@
+As-of 2026-03-30  history 2026-01-05 to 2026-03-29 (12 weeks)  z=1.65
+Supplier ACME-1  cap 800.5  uncapped 3363.60  allocated 723.60
+  CASE-B  qty 72  value 720  CAPPED  PACK_ROUNDED,STOCKOUT_RISK
+  CASE-C  qty 36  value 3.60  ORDER  STOCKOUT_RISK
+Supplier ACME-2  cap none  uncapped 936.00  allocated 936.00
+  CASE-E  qty 198  value 891.0  ORDER  PACK_ROUNDED,STOCKOUT_RISK,NO_CAP
+  CASE-J  qty 60  value 45.00  ORDER  OUTLIER_CLIPPED,PACK_ROUNDED,STOCKOUT_RISK,NO_CAP
+Supplier ACME-3  cap 1500.00  uncapped 207.90  allocated 207.90
+  CASE-F  qty 198  value 207.90  ORDER  STOCKOUT_RISK
+Supplier ACME-4  cap 10  uncapped 0  allocated 0
+Supplier ACME-5  cap 250.00  uncapped 0  allocated 0.00
+Status counts:
+  CAPPED: 1
+  DEFERRED_CAP: 1
+  ERROR: 3
+  NO_DEMAND: 1
+  NO_ORDER_NEEDED: 1
+  ORDER: 4
+  SKIPPED_NO_HISTORY: 2
+Deferred items: CASE-A
+ERROR CASE-H: Bad data: unreadable number.
+ERROR CASE-K: Bad data: unit_cost < 0.
+ERROR CASE-I: Bad data: unknown supplier.
+First stockout risk CASE-A: Forecast 70.0/week (10.00/day), lead 14 d, SS 0, IP 100, ROP 140, OUT 440, need 340, MOQ 400, pack 48, order 432. Deferred: cap left 76.90 cannot buy the MOQ and pack.
