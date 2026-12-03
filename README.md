@@ -1,5 +1,7 @@
 # forecast-to-po-planner-go
 
+[![ci](https://github.com/andrew-myers-collab/forecast-to-po-planner-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/forecast-to-po-planner-go/actions/workflows/ci.yml)
+
 A Go port of the Python tool `forecast-to-po-planner`. The rules, formulas, rule IDs, rounding, output files and exit codes are the same.
 
 ## Problem
