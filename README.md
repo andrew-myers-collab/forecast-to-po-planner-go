@@ -121,3 +121,7 @@ History window: the `--weeks` complete weeks that end before the Monday on or be
 Single-week plan only. No roll-forward, seasonality, price breaks, multi-echelon stock, PO sending or ERP access. The forecast is a weighted mean, not a statistical model. Safety stock uses demand variance only, not lead-time variance. Money values use `int64`, so a value with more than about 18 digits overflows.
 
 All data is synthetic.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
